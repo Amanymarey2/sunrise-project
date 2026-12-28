@@ -78,6 +78,9 @@ python dashboard/build_dashboard.py
 - `data/`: synthetic data
 - `docs/`: swimlane (editable `.drawio`), workflow and strategy notes
 
+## AI use
+I built this project with Claude (Anthropic). Claude generated the synthetic data and drafted the code, diagrams, dashboard and documentation. I set the project direction and KPIs and reviewed the work.
+
 ## Limitations
 - Keyword rules, not a language model. Wording they were not written for is missed.
 - Negation is basic: a sign after "no ... but" in the same sentence can be missed.
