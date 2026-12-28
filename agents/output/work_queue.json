@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "SYN-001",
+    "received_at": "2026-12-14T09:00",
+    "visit_note": "SpO2 dropped to 87% during walking. Right calf feels tight. Denies chest pain.",
+    "conditions": [
+      "Joint replacement",
+      "Heart failure"
+    ],
+    "high_alert_meds": [
+      "Anticoagulant",
+      "Diuretic",
+      "Opioid"
+    ],
+    "missing": [
+      "face_to_face_note"
+    ],
+    "urgent_flags": {},
+    "records_request": "Please send: face to face note",
+    "tasks": [
+      {
+        "owner": "Admin",
+        "task": "Verify eligibility and book initial visit",
+        "due": "2026-12-16T09:00"
+      },
+      {
+        "owner": "Nurse",
+        "task": "Confirm orders and complete initial visit",
+        "due": "2026-12-16T09:00"
+      },
+      {
+        "owner": "Intake coordinator",
+        "task": "Send drafted records request",
+        "due": "2026-12-16T09:00"
+      }
+    ],
+    "draft_summary": "DRAFT - unsigned\nConditions: Joint replacement, Heart failure\nHigh-alert medicines: Anticoagulant, Diuretic, Opioid\nOutstanding documents: face to face note\nVisit note: SpO2 dropped to 87% during walking. Right calf feels tight. Denies chest pain.",
+    "alerts": [
+      {
+        "sign": "Low oxygen",
+        "evidence": "SpO2 dropped to 87% during walking."
+      },
+      {
+        "sign": "Possible DVT",
+        "evidence": "Right calf feels tight."
+      }
+    ]
+  },
+  {
+    "case_id": "SYN-002",
+    "received_at": "2026-12-15T11:30",
+    "visit_note": "Wound dressing changed. No calf pain.",
+    "conditions": [
+      "Diabetes",
+      "Wound"
+    ],
+    "high_alert_meds": [
+      "Insulin"
+    ],
+    "missing": [],
+    "urgent_flags": {},
+    "records_request": "",
+    "tasks": [
+      {
+        "owner": "Admin",
+        "task": "Verify eligibility and book initial visit",
+        "due": "2026-12-17T11:30"
+      },
+      {
+        "owner": "Nurse",
+        "task": "Confirm orders and complete initial visit",
+        "due": "2026-12-17T11:30"
+      }
+    ],
+    "draft_summary": "DRAFT - unsigned\nConditions: Diabetes, Wound\nHigh-alert medicines: Insulin\nOutstanding documents: none identified in the text\nVisit note: Wound dressing changed. No calf pain.",
+    "alerts": []
+  },
+  {
+    "case_id": "SYN-003",
+    "received_at": "2026-12-16T14:00",
+    "visit_note": "",
+    "conditions": [
+      "Stroke"
+    ],
+    "high_alert_meds": [
+      "Antiplatelet"
+    ],
+    "missing": [
+      "physician_order",
+      "medication_list",
+      "insurance_authorization"
+    ],
+    "urgent_flags": {
+      "Swallowing risk": "Coughing with thin liquids at discharge."
+    },
+    "records_request": "Please send: physician order, medication list, insurance authorization",
+    "tasks": [
+      {
+        "owner": "Nurse",
+        "task": "URGENT: assess flagged signs now",
+        "due": "2026-12-16T14:00"
+      },
+      {
+        "owner": "Admin",
+        "task": "Verify eligibility and book initial visit",
+        "due": "2026-12-18T14:00"
+      },
+      {
+        "owner": "Nurse",
+        "task": "Confirm orders and complete initial visit",
+        "due": "2026-12-18T14:00"
+      },
+      {
+        "owner": "Intake coordinator",
+        "task": "Send drafted records request",
+        "due": "2026-12-18T14:00"
+      }
+    ],
+    "draft_summary": "DRAFT - unsigned\nConditions: Stroke\nHigh-alert medicines: Antiplatelet\nOutstanding documents: physician order, medication list, insurance authorization\nVisit note: not yet recorded",
+    "alerts": []
+  }
+]

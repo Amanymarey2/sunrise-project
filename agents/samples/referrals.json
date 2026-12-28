@@ -1,0 +1,14 @@
+[
+ {"case_id": "SYN-001", "received_at": "2026-12-14T09:00",
+  "referral_text": "78-year-old after right knee replacement. History of heart failure. Takes apixaban, furosemide and oxycodone.",
+  "documents": ["physician_order", "medication_list", "insurance_authorization"],
+  "visit_note": "SpO2 dropped to 87% during walking. Right calf feels tight. Denies chest pain."},
+ {"case_id": "SYN-002", "received_at": "2026-12-15T11:30",
+  "referral_text": "Diabetes with a foot ulcer. On insulin.",
+  "documents": ["face_to_face_note", "physician_order", "medication_list", "insurance_authorization"],
+  "visit_note": "Wound dressing changed. No calf pain."},
+ {"case_id": "SYN-003", "received_at": "2026-12-16T14:00",
+  "referral_text": "Recent stroke. Coughing with thin liquids at discharge. On clopidogrel.",
+  "documents": ["face_to_face_note"],
+  "visit_note": ""}
+]
